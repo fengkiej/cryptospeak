@@ -1,3 +1,5 @@
+
+
 *The Cryptospeak Dictionary*
 
 The ELI5 dictionary of jargon, lingo, and slangs commonly used in web3 and crypto communities.
@@ -43,7 +45,7 @@ The ELI5 dictionary of jargon, lingo, and slangs commonly used in web3 and crypt
 |**lfg**| let's fucking go / used when someone is excited about something |
 |**staking**| commit to hodl crypto token or coin in a protocol or smart contract|
 |**farm**| usually in the form of LP staking for profit|
-|**rug**| from **rugpull** (pulling the carpet) to refer a project is a scam|
+|**rug**| from **rugpull** (pulling the carpet) to refer to a project as a scam|
 |**ohm forks**| the ultimate ponzi scheme|
 |**larp**| live-action role playing to be a whale in crypto|
 |**wen**| when |
